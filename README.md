@@ -16,7 +16,7 @@ Build Caddy with:
 xcaddy build --with github.com/Djelibeybi/caddy-dns-oraclecloud
 ```
 
-This module currently requires Go 1.25 or newer because the pinned Caddy and `libdns-oraclecloud` versions both require it.
+This module requires Go 1.26 or newer, because Caddy and the OCI Go SDK both require it.
 
 ## Configuration
 
