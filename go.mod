@@ -2,6 +2,9 @@ module github.com/caddy-dns/oraclecloud
 
 go 1.26.0
 
+// v1.0.0 declares the module's old path, so it can't be installed.
+retract v1.0.0
+
 require (
 	github.com/caddyserver/caddy/v2 v2.11.9
 	github.com/libdns/oraclecloud v1.2.0
